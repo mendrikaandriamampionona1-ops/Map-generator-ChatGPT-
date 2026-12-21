@@ -1,0 +1,10 @@
+BIBLIOTHEQUE OBJ REUTILISABLE
+madagascar_house.obj: Maison rurale malgache, murs crépis, toiture inclinée, porte et fenêtres
+roadside_market_stall.obj: Petit étal de marché couvert, structure bois et bâche
+bus_stop_shelter.obj: Abribus rural avec banc, poteaux et toit
+utility_pole.obj: Poteau électrique rural avec traverse et isolateurs
+road_sign.obj: Panneau routier rectangulaire sur poteau
+wood_fence_4m.obj: Segment de clôture en bois de quatre mètres
+palm_tree.obj: Palmier tropical avec tronc et huit palmes
+culvert_pipe.obj: Buse de drainage béton, entrée circulaire
+road_barrier.obj: Barrière béton de bord de route avec bande réfléchissante

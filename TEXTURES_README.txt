@@ -1,0 +1,1 @@
+Textures à fournir dans textures/ (PNG) : wall_plaster.png, roof_tile.png, wood.png, glass.png, market_tarp.png, concrete.png, metal.png, ceramic.png, sign.png, white.png, tropical_leaves.png, bark.png, dark.png, reflective.png. Remplacer les fichiers en conservant les noms. Les modèles OBJ sont des bases modifiables, pas des modèles scannés photogrammétriques.

@@ -1,0 +1,120 @@
+newmtl wall_plaster
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.15 0.15 0.15
+Ns 24
+d 1
+map_Kd textures/wall_plaster.png
+
+newmtl roof
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.15 0.15 0.15
+Ns 24
+d 1
+map_Kd textures/roof_tile.png
+
+newmtl door_wood
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.15 0.15 0.15
+Ns 24
+d 1
+map_Kd textures/wood.png
+
+newmtl window_glass
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.15 0.15 0.15
+Ns 24
+d 1
+map_Kd textures/glass.png
+
+newmtl wood
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.15 0.15 0.15
+Ns 24
+d 1
+map_Kd textures/wood.png
+
+newmtl canopy
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.15 0.15 0.15
+Ns 24
+d 1
+map_Kd textures/market_tarp.png
+
+newmtl concrete
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.15 0.15 0.15
+Ns 24
+d 1
+map_Kd textures/concrete.png
+
+newmtl metal
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.15 0.15 0.15
+Ns 24
+d 1
+map_Kd textures/metal.png
+
+newmtl insulator
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.15 0.15 0.15
+Ns 24
+d 1
+map_Kd textures/ceramic.png
+
+newmtl sign_face
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.15 0.15 0.15
+Ns 24
+d 1
+map_Kd textures/sign.png
+
+newmtl sign_white
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.15 0.15 0.15
+Ns 24
+d 1
+map_Kd textures/white.png
+
+newmtl leaves
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.15 0.15 0.15
+Ns 24
+d 1
+map_Kd textures/tropical_leaves.png
+
+newmtl bark
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.15 0.15 0.15
+Ns 24
+d 1
+map_Kd textures/bark.png
+
+newmtl dark_opening
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.15 0.15 0.15
+Ns 24
+d 1
+map_Kd textures/dark.png
+
+newmtl reflector
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.15 0.15 0.15
+Ns 24
+d 1
+map_Kd textures/reflective.png
+
