@@ -1,3 +1,13 @@
-plugins {
-    id 'com.android.application' version '8.7.3' apply false
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.pbs2.mapgenerator'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.pbs2.mapgenerator'
+        minSdk 26
+        targetSdk 35
+        versionCode 2
+        versionName '0.2-prototype'
+    }
 }
