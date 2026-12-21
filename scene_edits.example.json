@@ -1,0 +1,7 @@
+{
+  "schema": "pbs2-scene-edit-v1",
+  "objects": [
+    {"id":"maison_01","asset":"madagascar_house","position":[18,120,0],"rotation_z_deg":25,"scale":1.0,"textures":{"wall_plaster":"wall_plaster_custom.png"}},
+    {"id":"abribus_01","asset":"bus_stop_shelter","position":[-14,250,0],"rotation_z_deg":0,"scale":1.0,"textures":{}}
+  ]
+}
